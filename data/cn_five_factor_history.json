@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-09",
+    "value": 48,
+    "model": "five_factor_v1",
+    "factor_count": 3,
+    "factors": {
+      "RSI": 44.11,
+      "趋势": 5.2,
+      "市场宽度": 85.59
+    },
+    "weights": {
+      "RSI": 0.307692,
+      "趋势": 0.307692,
+      "市场宽度": 0.384615
+    }
+  },
+  {
     "date": "2026-12-08",
     "value": 21,
     "model": "five_factor_v1",
