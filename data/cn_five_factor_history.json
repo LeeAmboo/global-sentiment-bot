@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-28",
+    "value": 19,
+    "model": "five_factor_v1",
+    "factor_count": 2,
+    "factors": {
+      "RSI": 32.05,
+      "趋势": 5.07
+    },
+    "weights": {
+      "RSI": 0.5,
+      "趋势": 0.5
+    }
+  },
+  {
     "date": "2026-12-25",
     "value": 17,
     "model": "five_factor_v1",
